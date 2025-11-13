@@ -1,6 +1,6 @@
 # Hello DevCrib Landing Page
 
-A professional, responsive landing page created for the DevCrib Community Week 1 Friday Challenge.
+A professional, responsive landing page created for the DevCrib Community Week 1 Friday Challenge by Ibrahim Sobur Bamidele.
 
 ## Project Description
 
@@ -20,6 +20,8 @@ This is a modern single-page website introducing myself as a Software Engineerin
 - HTML5
 - CSS3 (Grid, Flexbox, Media Queries, Custom Properties)
 - GitHub Pages (for hosting)
+- AI Chat Bot(For Documentation)
+-Vercel for Deployment
 
 ## Live Project
 
@@ -28,7 +30,7 @@ This is a modern single-page website introducing myself as a Software Engineerin
 ## Setup Instructions
 
 1. Clone or download the project files
-2. Replace placeholder text (`My Name`, contact details) with your information
+2. Replace placeholder text (`My Own Name`, contact details) with your information
 3. Upload to GitHub repository
 4. Enable GitHub Pages in repository settings
 5. Your site will be live at `https://[your-username].github.io/[repository-name]`
