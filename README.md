@@ -25,7 +25,7 @@ This is a modern single-page website introducing myself as a Software Engineerin
 
 ## Live Project
 
-[Add your GitHub Pages link here after deployment]
+https://hello-devcribamie.vercel.app/
 
 ## Setup Instructions
 
