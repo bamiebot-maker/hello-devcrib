@@ -4,7 +4,7 @@
     padding: 0;
     box-sizing: border-box;
 }
- /* variables for styling*/
+ /* variables for colors, fonts, and other reusable styles */
 :root {
     --primary: #2563eb;
     --primary-dark: #1d4ed8;
